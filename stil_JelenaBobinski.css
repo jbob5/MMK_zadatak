@@ -1,0 +1,44 @@
+{@charset "utf-8"}
+/* CSS Document */
+@import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Bogle&family=Bebas+Neue&display=swap');
+
+p{
+	color: white;
+	font-family: Times New Roman;
+	font-size: 20px;
+	line-height: 25px;
+	width: 600px;
+	background-color: darkgray;
+	margin: 10px;
+	text-align: center;
+	display: center;
+	float: right;
+}
+h1{
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 50px;
+  margin: 10px;
+}
+h2{
+	color: black;
+	font-family: Times New Roman;
+	font-size: 15px;
+	margin: 10px;
+}
+
+h3{
+	color: black;
+	font-family: Times New Roman;
+	font-size: 15px;
+	margin: 10px;
+	float: right;
+}
+
+ul {list-style-type: square;
+	background-color: lightgray;
+}
+ol {list-style-type: lower-roman;
+	background-color: lightgray;
+}
